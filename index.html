@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarachitt Ventures Pvt Ltd — Build Brands. Generate Growth. Create Impact.</title>
+  <meta name="description" content="AVPL is India's 360° growth and solution company. Strategy-led, culture-rooted, impact-first marketing, branding, content, events and product building." />
+  <meta name="theme-color" content="#0a0a0f" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aarachitt Ventures Pvt Ltd" />
+  <meta property="og:description" content="Build Brands. Generate Growth. Create Impact. India's 360° Growth & Solution Company." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Preloader ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <div class="preloader__logo">AVPL</div>
+      <div class="preloader__bar"><span id="preloaderFill"></span></div>
+      <div class="preloader__count" id="preloaderCount">0%</div>
+    </div>
+  </div>
+
+  <!-- ===== Custom cursor ===== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ===== Progress scroll bar ===== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== Announcement bar ===== -->
+  <div class="announce" id="announce">
+    <span class="announce__pulse"></span>
+    <span>Now building AI-integrated products &amp; growth systems for India's boldest brands.</span>
+    <a href="#contact" class="announce__link">Start a project &rarr;</a>
+  </div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__brand">
+      <span class="nav__mark">A</span>
+      <span class="nav__name">Aarachitt Ventures</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">Who We Are</a>
+      <a href="#services">Services</a>
+      <a href="#impact">Impact</a>
+      <a href="#assistant">AI Co-Pilot</a>
+      <a href="#contact" class="nav__cta">Let's Build &rarr;</a>
+    </nav>
+    <button class="nav__burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <canvas id="heroCanvas" class="hero__canvas"></canvas>
+      <div class="hero__glow"></div>
+      <div class="hero__inner">
+        <div class="hero__eyebrow reveal">
+          <span class="dot"></span> India's 360° Growth &amp; Solution Company
+        </div>
+        <h1 class="hero__title">
+          <span class="line"><span>Build</span> <em>Brands.</em></span>
+          <span class="line"><span>Generate</span> <em>Growth.</em></span>
+          <span class="line"><span>Create</span> <em>Impact.</em></span>
+        </h1>
+        <p class="hero__sub reveal">
+          Every successful brand begins with a story. Every growing business needs a strategy.
+          Every lasting impact requires execution. We bring it all together &mdash; from visibility
+          to credibility, and from credibility to scale.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#impact" class="btn btn--primary" data-magnetic>Explore Our Work</a>
+          <a href="#contact" class="btn btn--ghost" data-magnetic>Let's Build Together</a>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Branding</span><span class="sep">&bull;</span>
+        <span>Strategy</span><span class="sep">&bull;</span>
+        <span>Digital</span><span class="sep">&bull;</span>
+        <span>Social</span><span class="sep">&bull;</span>
+        <span>PR</span><span class="sep">&bull;</span>
+        <span>Events</span><span class="sep">&bull;</span>
+        <span>Influencer</span><span class="sep">&bull;</span>
+        <span>Content</span><span class="sep">&bull;</span>
+        <span>CSR</span><span class="sep">&bull;</span>
+        <span>Training</span><span class="sep">&bull;</span>
+        <span>MVP Build</span><span class="sep">&bull;</span>
+        <span>AI Products</span><span class="sep">&bull;</span>
+        <span>Web</span><span class="sep">&bull;</span>
+        <span>Activation</span><span class="sep">&bull;</span>
+      </div>
+      <div class="marquee__track" aria-hidden="true">
+        <span>Branding</span><span class="sep">&bull;</span>
+        <span>Strategy</span><span class="sep">&bull;</span>
+        <span>Digital</span><span class="sep">&bull;</span>
+        <span>Social</span><span class="sep">&bull;</span>
+        <span>PR</span><span class="sep">&bull;</span>
+        <span>Events</span><span class="sep">&bull;</span>
+        <span>Influencer</span><span class="sep">&bull;</span>
+        <span>Content</span><span class="sep">&bull;</span>
+        <span>CSR</span><span class="sep">&bull;</span>
+        <span>Training</span><span class="sep">&bull;</span>
+        <span>MVP Build</span><span class="sep">&bull;</span>
+        <span>AI Products</span><span class="sep">&bull;</span>
+        <span>Web</span><span class="sep">&bull;</span>
+        <span>Activation</span><span class="sep">&bull;</span>
+      </div>
+    </div>
+
+    <!-- ===== WHO WE ARE ===== -->
+    <section class="about" id="about">
+      <div class="section-head">
+        <span class="section-tag reveal">Who We Are</span>
+        <h2 class="section-statement reveal">
+          Where <em>creativity</em> meets <em>commerce</em>, and stories drive scale.
+        </h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__copy reveal">
+          <p>
+            Aarachitt Ventures was founded on a simple belief: <strong>growth is not a department — it's a way of thinking.</strong>
+            In a world crowded with noise, brands don't grow by speaking louder. They grow by creating meaning,
+            building trust, and delivering value consistently.
+          </p>
+          <p>
+            We help businesses, institutions, entrepreneurs, and changemakers do exactly that &mdash;
+            through strategy-led, culture-rooted, impact-first marketing.
+          </p>
+          <div class="about__mv">
+            <div class="mv">
+              <h3>Mission</h3>
+              <p>To help businesses, institutions, startups and creators build brands, generate growth, and create meaningful impact through strategy-driven marketing and storytelling.</p>
+            </div>
+            <div class="mv">
+              <h3>Vision</h3>
+              <p>To become India's most trusted growth partner &mdash; where creativity, culture, and commerce come together to build brands that matter.</p>
+            </div>
+          </div>
+        </div>
+        <aside class="founder reveal">
+          <div class="founder__card" data-tilt>
+            <div class="founder__avatar">AP</div>
+            <div class="founder__meta">
+              <span class="founder__role">Founder</span>
+              <h3 class="founder__name">Aniket Pandya</h3>
+            </div>
+            <ul class="founder__markers">
+              <li>Founder of <strong>ATFA</strong> &mdash; performing arts initiative</li>
+              <li>Built <strong>Startup Sabha</strong> &mdash; entrepreneurship community</li>
+              <li>Deep experience across CSR, theatre, culture, events &amp; marketing</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <div class="values">
+        <div class="value reveal" data-tilt>
+          <span class="value__num">01</span>
+          <h4>Strategy-Led</h4>
+          <p>Every move is informed by data, research and a clear roadmap to results.</p>
+        </div>
+        <div class="value reveal" data-tilt>
+          <span class="value__num">02</span>
+          <h4>Culture-Rooted</h4>
+          <p>We build from human truth and cultural insight, not borrowed trends.</p>
+        </div>
+        <div class="value reveal" data-tilt>
+          <span class="value__num">03</span>
+          <h4>Impact-First</h4>
+          <p>Creativity that earns attention and converts it into measurable scale.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES (Gamified) ===== -->
+    <section class="services" id="services">
+      <div class="section-head">
+        <span class="section-tag reveal">The AVPL Growth Ecosystem</span>
+        <h2 class="section-statement reveal">
+          Explore the full <em>universe</em> of growth.
+        </h2>
+      </div>
+
+      <div class="services__progress reveal">
+        <div class="services__progress-text">
+          Services explored: <strong><span id="exploredCount">0</span>/14</strong>
+        </div>
+        <div class="services__progress-bar"><span id="progressFill"></span></div>
+      </div>
+
+      <div class="services__grid" id="servicesGrid"><!-- injected by JS --></div>
+
+      <div class="services__unlock" id="servicesUnlock">
+        <div class="services__unlock-inner">
+          <span class="badge">🌟 Universe Mapped</span>
+          <h3>You've mapped the full AVPL universe.</h3>
+          <p>Now let's build <em>yours</em>.</p>
+          <a href="#contact" class="btn btn--primary" data-magnetic>Start Your Growth Story &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== IMPACT ===== -->
+    <section class="impact" id="impact">
+      <div class="section-head">
+        <span class="section-tag reveal">Our Impact</span>
+        <h2 class="section-statement reveal">
+          Brands. Institutions. Ventures. <em>Communities.</em>
+        </h2>
+      </div>
+
+      <div class="counters" id="counters">
+        <div class="counter reveal"><span class="counter__num" data-target="3">0</span><span class="counter__label">National Brands</span></div>
+        <div class="counter reveal"><span class="counter__num" data-target="3">0</span><span class="counter__label">Institutions</span></div>
+        <div class="counter reveal"><span class="counter__num" data-target="3">0</span><span class="counter__label">Ventures</span></div>
+        <div class="counter reveal"><span class="counter__num" data-target="1">0</span><span class="counter__label">Shared Mission</span></div>
+      </div>
+
+      <div class="impact__tabs reveal">
+        <button class="tab is-active" data-tab="brands">Brands</button>
+        <button class="tab" data-tab="institutions">Institutions</button>
+        <button class="tab" data-tab="ventures">Ventures</button>
+      </div>
+      <div class="impact__tiles" id="impactTiles"><!-- injected by JS --></div>
+    </section>
+
+    <!-- ===== AI ASSISTANT ===== -->
+    <section class="assistant" id="assistant">
+      <div class="assistant__glow"></div>
+      <div class="section-head">
+        <span class="section-tag reveal">AI Marketing Assistant</span>
+        <h2 class="section-statement reveal">Meet your marketing <em>co-pilot.</em></h2>
+        <p class="section-lead reveal">
+          Trained on AVPL's philosophy, services and expertise &mdash; here to help you explore ideas,
+          solve challenges, and discover growth opportunities.
+        </p>
+      </div>
+
+      <div class="chat reveal">
+        <div class="chat__header">
+          <div class="chat__avatar">AI</div>
+          <div>
+            <div class="chat__title">AVPL Marketer Brain</div>
+            <div class="chat__status"><span class="online"></span> Online &middot; demo mode</div>
+          </div>
+          <button class="chat__settings" id="chatSettings" title="Configure API key">⚙</button>
+        </div>
+
+        <div class="chat__keybar" id="keyBar" hidden>
+          <input type="password" id="apiKeyInput" placeholder="Paste your OpenAI API key (sk-...) — stored only in your browser" />
+          <button id="saveKey" class="btn btn--small">Save</button>
+        </div>
+
+        <div class="chat__body" id="chatBody">
+          <div class="msg msg--bot">
+            <div class="msg__bubble">Hi! I'm the AVPL Marketing Co-Pilot. Ask me for a campaign idea, a caption, or what AVPL can do for your brand. 🚀</div>
+          </div>
+        </div>
+
+        <div class="chat__prompts" id="chatPrompts">
+          <button class="chip">Give me a campaign idea for my brand</button>
+          <button class="chip">Write a social media caption for my product</button>
+          <button class="chip">What services does AVPL offer?</button>
+        </div>
+
+        <form class="chat__input" id="chatForm">
+          <input type="text" id="chatInput" placeholder="Ask the AVPL Co-Pilot anything..." autocomplete="off" />
+          <button type="submit" class="chat__send" aria-label="Send">&uarr;</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== FINAL CTA / CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="contact__bg"></div>
+      <div class="contact__inner">
+        <span class="section-tag reveal">Your Next Growth Story Starts Here</span>
+        <h2 class="contact__title reveal">
+          Come <em>build</em>, <em>grow</em> &amp; <em>disrupt</em> with us.
+        </h2>
+        <p class="contact__lead reveal">
+          Every successful brand was once an idea. Every thriving business was once a challenge.
+          Every impactful movement began with a conversation. Let's start yours.
+        </p>
+
+        <form class="contact__form reveal" id="contactForm">
+          <div class="field"><input type="text" name="name" required placeholder=" " /><label>Your name</label></div>
+          <div class="field"><input type="email" name="email" required placeholder=" " /><label>Email</label></div>
+          <div class="field field--full"><input type="text" name="brand" placeholder=" " /><label>Brand / Organisation</label></div>
+          <div class="field field--full"><textarea name="message" rows="3" required placeholder=" "></textarea><label>What do you want to build?</label></div>
+          <button type="submit" class="btn btn--primary btn--block" data-magnetic>Send &amp; Let's Build &rarr;</button>
+        </form>
+        <p class="contact__note" id="contactNote" hidden>Thanks — your message is ready to send. We'll be in touch soon!</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo">Aarachitt Ventures Pvt Ltd</div>
+        <p>Build Brands. Generate Growth. Create Impact.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#about">Who We Are</a>
+        <a href="#services">Services</a>
+        <a href="#impact">Impact</a>
+        <a href="#assistant">AI Co-Pilot</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer__social">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="X">x</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; <span id="year"></span> Aarachitt Ventures Pvt Ltd. All rights reserved.</span>
+      <span>Strategy-Led &middot; Culture-Rooted &middot; Impact-First</span>
+    </div>
+  </footer>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
